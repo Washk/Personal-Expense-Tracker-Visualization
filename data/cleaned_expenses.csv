@@ -1,0 +1,201 @@
+Date,Category,Amount,Payment_Method,Description
+2026-01-01,Entertainment,2528.4,Debit Card,Event
+2026-01-01,Shopping,513.88,Debit Card,Clothes
+2026-01-01,Entertainment,3781.5,UPI,Streaming Subscription
+2026-01-02,Other,4694.61,UPI,Personal Expense
+2026-01-03,Food,2391.95,UPI,Restaurant
+2026-01-03,Shopping,2688.47,Debit Card,Online Shopping
+2026-01-04,Other,237.65,Cash,Miscellaneous
+2026-01-05,Education,4995.31,Cash,Books
+2026-01-05,Transport,1071.85,Credit Card,Cab
+2026-01-06,Other,4403.77,UPI,Miscellaneous
+2026-01-07,Other,3555.82,Credit Card,Miscellaneous
+2026-01-07,Bills,3965.14,Debit Card,Electricity Bill
+2026-01-08,Food,1782.13,Cash,Lunch
+2026-01-09,Other,2409.87,Credit Card,Personal Expense
+2026-01-09,Shopping,4554.51,Debit Card,Online Shopping
+2026-01-09,Other,399.07,Credit Card,Miscellaneous
+2026-01-09,Other,3835.32,Credit Card,Miscellaneous
+2026-01-10,Bills,1538.35,Debit Card,Water Bill
+2026-01-11,Food,1980.2,Credit Card,Breakfast
+2026-01-11,Transport,3142.51,UPI,Auto
+2026-01-12,Bills,1503.62,UPI,Internet Bill
+2026-01-13,Food,155.72,Credit Card,Restaurant
+2026-01-15,Shopping,4166.67,Credit Card,Online Shopping
+2026-01-16,Healthcare,98.41,Credit Card,Medicine
+2026-01-16,Education,2793.74,UPI,Course
+2026-01-18,Shopping,3619.1,Cash,Clothes
+2026-01-18,Transport,1463.56,UPI,Cab
+2026-01-21,Entertainment,4901.63,UPI,Event
+2026-01-23,Food,2352.36,UPI,Dinner
+2026-01-23,Transport,82.85,UPI,Fuel
+2026-01-24,Food,2240.42,Cash,Lunch
+2026-01-28,Transport,1258.7,Debit Card,Metro
+2026-01-29,Food,2980.57,UPI,Lunch
+2026-01-30,Transport,858.28,Credit Card,Bus
+2026-01-31,Bills,4702.68,Cash,Water Bill
+2026-01-31,Other,4673.2,Cash,Personal Expense
+2026-02-01,Entertainment,3225.7,Debit Card,Gaming
+2026-02-01,Healthcare,4166.42,Debit Card,Medicine
+2026-02-04,Bills,899.92,Credit Card,Internet Bill
+2026-02-05,Other,1638.7,Debit Card,Miscellaneous
+2026-02-05,Bills,1363.54,Debit Card,Water Bill
+2026-02-05,Education,3251.59,Cash,Study Material
+2026-02-06,Entertainment,2907.01,UPI,Gaming
+2026-02-07,Entertainment,2665.01,Credit Card,Event
+2026-02-07,Other,4608.89,Debit Card,Other Expense
+2026-02-07,Entertainment,195.58,Debit Card,Movie
+2026-02-08,Entertainment,270.6,Debit Card,Movie
+2026-02-09,Food,4425.87,Debit Card,Lunch
+2026-02-10,Shopping,2590.73,Credit Card,Clothes
+2026-02-11,Shopping,147.9,Debit Card,Online Shopping
+2026-02-12,Bills,1963.31,UPI,Electricity Bill
+2026-02-12,Education,1916.5,UPI,Course
+2026-02-12,Entertainment,642.16,Debit Card,Streaming Subscription
+2026-02-14,Entertainment,4089.51,Cash,Streaming Subscription
+2026-02-14,Food,1248.78,UPI,Lunch
+2026-02-16,Other,4298.05,Credit Card,Personal Expense
+2026-02-16,Healthcare,822.1,Credit Card,Pharmacy
+2026-02-17,Shopping,4111.59,Cash,Clothes
+2026-02-19,Entertainment,946.62,UPI,Gaming
+2026-02-21,Shopping,2010.63,Debit Card,Shoes
+2026-02-22,Other,3230.75,Credit Card,Other Expense
+2026-02-23,Other,4200.5,Credit Card,Miscellaneous
+2026-02-24,Education,937.64,Debit Card,Stationery
+2026-02-24,Entertainment,3111.55,UPI,Gaming
+2026-02-24,Bills,3351.92,Debit Card,Water Bill
+2026-02-26,Other,846.83,Cash,Other Expense
+2026-02-28,Healthcare,1061.18,Cash,Doctor Consultation
+2026-02-28,Food,249.86,Debit Card,Breakfast
+2026-02-28,Shopping,3458.66,Cash,Shoes
+2026-03-01,Food,2233.73,Credit Card,Breakfast
+2026-03-02,Bills,739.1,Credit Card,Mobile Recharge
+2026-03-03,Bills,1267.77,UPI,Internet Bill
+2026-03-03,Transport,2470.83,UPI,Fuel
+2026-03-03,Food,2973.74,UPI,Dinner
+2026-03-03,Education,4638.44,Cash,Study Material
+2026-03-04,Education,3747.57,Credit Card,Course
+2026-03-07,Shopping,1057.09,UPI,Accessories
+2026-03-08,Transport,975.19,UPI,Metro
+2026-03-08,Shopping,888.84,UPI,Online Shopping
+2026-03-08,Bills,3720.02,Debit Card,Mobile Recharge
+2026-03-08,Bills,338.61,Credit Card,Water Bill
+2026-03-09,Shopping,4111.81,Debit Card,Online Shopping
+2026-03-09,Food,2797.28,Credit Card,Dinner
+2026-03-09,Bills,1598.16,UPI,Mobile Recharge
+2026-03-10,Healthcare,4772.53,Cash,Medicine
+2026-03-11,Transport,4579.52,Credit Card,Fuel
+2026-03-12,Shopping,4528.13,Credit Card,Shoes
+2026-03-12,Bills,335.85,UPI,Internet Bill
+2026-03-13,Other,4601.63,Cash,Miscellaneous
+2026-03-13,Education,4762.84,Cash,Course
+2026-03-14,Shopping,3942.8,UPI,Accessories
+2026-03-14,Bills,1010.32,Debit Card,Electricity Bill
+2026-03-14,Entertainment,196.93,UPI,Streaming Subscription
+2026-03-14,Bills,2435.0,Cash,Electricity Bill
+2026-03-15,Education,378.09,Cash,Stationery
+2026-03-15,Healthcare,1393.95,UPI,Doctor Consultation
+2026-03-16,Healthcare,3045.21,Debit Card,Medicine
+2026-03-19,Other,2963.43,Cash,Personal Expense
+2026-03-20,Bills,678.96,Debit Card,Water Bill
+2026-03-21,Bills,1599.65,Cash,Water Bill
+2026-03-21,Education,3345.45,Credit Card,Books
+2026-03-21,Other,3946.27,Credit Card,Miscellaneous
+2026-03-21,Healthcare,1869.25,Credit Card,Pharmacy
+2026-03-24,Transport,287.85,Credit Card,Auto
+2026-03-27,Bills,4048.72,Cash,Internet Bill
+2026-03-29,Food,1471.77,Debit Card,Lunch
+2026-03-30,Entertainment,4654.65,Cash,Movie
+2026-03-31,Healthcare,3974.03,Cash,Medicine
+2026-03-31,Entertainment,3547.16,Cash,Gaming
+2026-04-02,Transport,4035.07,UPI,Cab
+2026-04-02,Food,3047.13,Cash,Restaurant
+2026-04-03,Education,3397.75,Cash,Course
+2026-04-04,Transport,1816.9,Credit Card,Fuel
+2026-04-05,Transport,184.66,UPI,Bus
+2026-04-05,Transport,950.76,UPI,Metro
+2026-04-07,Food,2497.13,Credit Card,Dinner
+2026-04-07,Shopping,87.25,Cash,Clothes
+2026-04-10,Entertainment,719.44,Cash,Streaming Subscription
+2026-04-12,Education,901.04,UPI,Stationery
+2026-04-13,Transport,3392.96,Debit Card,Bus
+2026-04-14,Healthcare,2356.92,Cash,Pharmacy
+2026-04-14,Entertainment,1957.4,Debit Card,Movie
+2026-04-15,Education,873.99,UPI,Course
+2026-04-16,Healthcare,4854.31,Cash,Doctor Consultation
+2026-04-17,Bills,1123.02,UPI,Mobile Recharge
+2026-04-18,Healthcare,1596.78,UPI,Doctor Consultation
+2026-04-19,Education,4543.99,Cash,Books
+2026-04-20,Healthcare,4817.09,Credit Card,Pharmacy
+2026-04-20,Shopping,1721.91,Credit Card,Shoes
+2026-04-21,Shopping,1518.47,Cash,Clothes
+2026-04-22,Transport,841.99,Credit Card,Fuel
+2026-04-22,Entertainment,143.76,Debit Card,Streaming Subscription
+2026-04-24,Entertainment,427.38,Debit Card,Streaming Subscription
+2026-04-25,Transport,2863.33,Debit Card,Fuel
+2026-04-26,Entertainment,1017.64,Credit Card,Streaming Subscription
+2026-04-29,Entertainment,4795.36,UPI,Streaming Subscription
+2026-04-30,Shopping,3753.06,Debit Card,Accessories
+2026-04-30,Entertainment,855.23,Cash,Event
+2026-05-01,Transport,1537.84,UPI,Metro
+2026-05-01,Bills,4958.29,Cash,Electricity Bill
+2026-05-02,Transport,727.58,Debit Card,Metro
+2026-05-02,Education,3005.66,Credit Card,Stationery
+2026-05-02,Education,3298.24,UPI,Books
+2026-05-06,Other,3359.25,Credit Card,Other Expense
+2026-05-07,Shopping,924.83,Debit Card,Shoes
+2026-05-07,Bills,3902.97,Credit Card,Electricity Bill
+2026-05-07,Transport,2597.76,Cash,Cab
+2026-05-07,Transport,4087.2,Debit Card,Auto
+2026-05-11,Food,646.62,UPI,Lunch
+2026-05-12,Entertainment,1054.94,Credit Card,Gaming
+2026-05-12,Healthcare,4086.26,Debit Card,Medicine
+2026-05-16,Entertainment,3204.09,Cash,Event
+2026-05-16,Other,3785.13,Credit Card,Other Expense
+2026-05-16,Healthcare,4515.52,Credit Card,Doctor Consultation
+2026-05-17,Other,868.32,Cash,Other Expense
+2026-05-18,Bills,798.23,Cash,Water Bill
+2026-05-20,Education,464.42,Cash,Books
+2026-05-21,Transport,1416.46,Debit Card,Fuel
+2026-05-21,Bills,1483.17,UPI,Internet Bill
+2026-05-22,Entertainment,910.26,Debit Card,Event
+2026-05-22,Other,4924.43,Debit Card,Personal Expense
+2026-05-23,Food,304.52,Cash,Restaurant
+2026-05-25,Transport,4314.71,Credit Card,Cab
+2026-05-25,Bills,1926.69,UPI,Electricity Bill
+2026-05-27,Shopping,2102.68,Credit Card,Shoes
+2026-05-28,Food,2707.74,Debit Card,Restaurant
+2026-05-29,Education,4689.01,UPI,Study Material
+2026-05-29,Entertainment,687.76,Debit Card,Streaming Subscription
+2026-05-30,Transport,4545.85,UPI,Metro
+2026-05-30,Transport,4866.1,UPI,Cab
+2026-06-01,Education,1629.24,UPI,Books
+2026-06-01,Other,672.8,UPI,Other Expense
+2026-06-01,Entertainment,3378.81,UPI,Event
+2026-06-03,Food,2436.46,UPI,Lunch
+2026-06-03,Other,4896.93,Debit Card,Personal Expense
+2026-06-07,Shopping,4947.37,Credit Card,Shoes
+2026-06-07,Education,1797.11,UPI,Study Material
+2026-06-08,Other,2032.86,Debit Card,Personal Expense
+2026-06-08,Transport,1658.57,Debit Card,Auto
+2026-06-09,Shopping,2928.25,Credit Card,Online Shopping
+2026-06-10,Bills,2372.26,UPI,Water Bill
+2026-06-11,Bills,638.39,UPI,Internet Bill
+2026-06-13,Education,2690.12,Cash,Books
+2026-06-13,Transport,4820.45,Credit Card,Cab
+2026-06-14,Education,1273.81,UPI,Stationery
+2026-06-15,Other,3538.76,UPI,Miscellaneous
+2026-06-15,Education,2241.7,Cash,Study Material
+2026-06-18,Transport,3657.28,Cash,Metro
+2026-06-18,Education,2344.31,Cash,Books
+2026-06-19,Education,3005.99,Debit Card,Course
+2026-06-20,Education,75.81,Cash,Course
+2026-06-21,Other,2132.61,UPI,Other Expense
+2026-06-22,Transport,4797.24,Cash,Bus
+2026-06-24,Food,2513.46,Credit Card,Lunch
+2026-06-25,Other,3371.19,UPI,Miscellaneous
+2026-06-25,Bills,807.83,Debit Card,Electricity Bill
+2026-06-28,Bills,966.58,Debit Card,Mobile Recharge
+2026-06-29,Education,632.92,Credit Card,Stationery
+2026-06-29,Entertainment,3971.24,Cash,Gaming
+2026-06-29,Shopping,1789.14,Cash,Shoes
